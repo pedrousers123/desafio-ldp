@@ -119,3 +119,5 @@ function removerPokemon(indice) {
     mostrarFavoritos();
 
 }
+
+
